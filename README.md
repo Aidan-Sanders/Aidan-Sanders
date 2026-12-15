@@ -16,7 +16,7 @@ Email: aidan.sanders1316@gmail.com &#x1F4E7;
 
 </p>
 
-<a href="https://www.linkedin.com/in/Aidan-Sanders/">
+<a href="https://www.linkedin.com/in/itsaidansanders/">
 <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="mailto:aidan.sanders1316@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
